@@ -2,4 +2,6 @@
 int main()
 {
   int m,n,sum;
+
+   scanf("%d%d",&m,&n);
 }
